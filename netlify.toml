@@ -1,3 +1,4 @@
+# Legacy Netlify config (optional — remove if you only use Vercel; see vercel.json).
 # Faithspace on Netlify
 #
 # Publish directory must be the folder that contains dashboard.html, data/, public/, etc.

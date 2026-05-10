@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/postbuild-copy.mjs",
     "preview": "vite preview",
     "music:import": "node scripts/import-music.js",
     "music:import:force": "node scripts/import-music.js --force",
