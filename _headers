@@ -1,0 +1,10 @@
+# Cloudflare Pages / Netlify-compatible static headers (publish from site root).
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/song-content/*
+  Cache-Control: public, max-age=0, must-revalidate

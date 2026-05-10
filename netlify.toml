@@ -1,0 +1,26 @@
+# Faithspace on Netlify
+#
+# Publish directory must be the folder that contains dashboard.html, data/, public/, etc.
+# If the Netlify UI "Publish directory" differs, align it with `publish` below (or change this value).
+#
+# Stale pages after a good deploy: Deploys → "Clear cache and deploy site", and bump
+# <meta name="faithspace-deploy" ...> in dashboard.html when you change data/ or shell markup.
+
+[build]
+  publish = "."
+
+# HTML shells: revalidate so new dashboard ships on the next request.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/song-content/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

@@ -1,0 +1,28 @@
+{
+  "name": "faithspace",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "music:import": "node scripts/import-music.js",
+    "music:import:force": "node scripts/import-music.js --force",
+    "music:metadata": "node scripts/fetch-metadata.js",
+    "music:metadata:force": "node scripts/fetch-metadata.js --force",
+    "music:verify-covers": "node scripts/verify-covers.js",
+    "music:verify-covers:force": "node scripts/verify-covers.js --force"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.10",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.10",
+    "aos": "^2.3.4",
+    "firebase": "^11.9.1"
+  }
+}

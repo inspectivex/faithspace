@@ -1,0 +1,7 @@
+form > div {
+  width: 100%;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+form > div.hidden {
+  display: none;
+}
